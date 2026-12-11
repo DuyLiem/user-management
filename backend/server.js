@@ -15,7 +15,7 @@ require("dotenv").config();
 
 // Connect to MongoDB
 mongoose
-    .connect(process.env.MONGO_DB_URI)
+    .connect(process.env.MONGO_URI)
     .then(() => console.log("Connected to MongoDB"))
     .catch((err) => console.error("MongoDB Error:", err));
 
